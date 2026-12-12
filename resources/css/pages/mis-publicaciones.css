@@ -3,7 +3,7 @@
 /* ============================================================
    MIS PUBLICACIONES – gestión de publicaciones propias y de
    las solicitudes de reserva que ha recibido cada una.
-   Reutiliza tokens de dashboard.css (azul #1a9ecf, bordes #ececec,
+   Reutiliza tokens de dashboard.css (azul #14789d, bordes #ececec,
    texto #333, radios 12px), igual que perfil.css / crear-publicacion.css.
    ============================================================ */
 
@@ -19,24 +19,24 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   font-weight: 700;
-  color: #888;
+  color: #6b6b6b;
   text-decoration: none;
   margin-bottom: 18px;
 }
-.mp-back-link:hover { color: #1a9ecf; }
+.mp-back-link:hover { color: #14789d; }
 
-.mp-title { font-size: 26px; font-weight: 800; color: #1c1c1c; margin: 0 0 4px; }
-.mp-subtitle { font-size: 14px; color: #888; margin: 0 0 28px; }
+.mp-title { font-size: calc(26px * var(--escala-texto, 1)); font-weight: 800; color: #1c1c1c; margin: 0 0 4px; }
+.mp-subtitle { font-size: calc(14px * var(--escala-texto, 1)); color: #6b6b6b; margin: 0 0 28px; }
 
 /* ---------- ENCABEZADO DE SECCIÓN (Publicaciones / Roomie) ---------- */
 .mp-section-heading {
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: .04em;
-  color: #999;
+  color: #6b6b6b;
   margin: 0 0 14px;
   padding-top: 8px;
   border-top: 1px solid #f0f0f0;
@@ -61,21 +61,21 @@
 .mp-pub-img { width: 92px; height: 92px; border-radius: 12px; object-fit: cover; flex-shrink: 0; }
 .mp-pub-img.is-avatar { border-radius: 50%; }
 .mp-pub-body { flex: 1; min-width: 0; }
-.mp-pub-title { font-size: 16px; font-weight: 800; color: #1c1c1c; margin: 0 0 3px; }
-.mp-pub-sub { font-size: 13px; color: #888; margin: 0 0 6px; }
-.mp-pub-price { font-size: 14.5px; font-weight: 800; color: #1a9ecf; }
+.mp-pub-title { font-size: calc(16px * var(--escala-texto, 1)); font-weight: 800; color: #1c1c1c; margin: 0 0 3px; }
+.mp-pub-sub { font-size: calc(13px * var(--escala-texto, 1)); color: #6b6b6b; margin: 0 0 6px; }
+.mp-pub-price { font-size: calc(14.5px * var(--escala-texto, 1)); font-weight: 800; color: #14789d; }
 .mp-pub-state {
   display: inline-block;
   margin-left: 10px;
-  font-size: 11px;
+  font-size: calc(11px * var(--escala-texto, 1));
   font-weight: 700;
-  color: #17874a;
+  color: #13703c;
   background: #e4f7ea;
   padding: 3px 10px;
   border-radius: 20px;
   vertical-align: middle;
 }
-.mp-pub-state.is-rating { color: #1a9ecf; background: #eaf6fc; }
+.mp-pub-state.is-rating { color: #14789d; background: #eaf6fc; }
 
 /* Reemplaza a .mp-pub-state para estado_inmueble: se ve igual (píldora
    de color), pero es un <select> real para poder cambiar el estado sin
@@ -84,7 +84,7 @@
   appearance: none;
   -webkit-appearance: none;
   font-family: inherit;
-  font-size: 11px;
+  font-size: calc(11px * var(--escala-texto, 1));
   font-weight: 700;
   margin-left: 10px;
   padding: 4px 24px 4px 10px;
@@ -93,7 +93,7 @@
   cursor: pointer;
   vertical-align: middle;
   background-color: #e4f7ea;
-  color: #17874a;
+  color: #13703c;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317874a' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 8px center;
@@ -101,22 +101,22 @@
 }
 .mp-estado-select.is-reservado {
   background-color: #fff4e0;
-  color: #b4780a;
+  color: #8a5a00;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b4780a' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 }
 .mp-estado-select.is-no_disponible {
   background-color: #f7f7f8;
-  color: #888;
+  color: #6b6b6b;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 }
 .mp-estado-select.is-ya_encontro {
   background-color: #fff4e0;
-  color: #b4780a;
+  color: #8a5a00;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b4780a' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 }
 .mp-estado-select.is-pausado {
   background-color: #f7f7f8;
-  color: #888;
+  color: #6b6b6b;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 }
 
@@ -126,11 +126,11 @@
   min-width: 110px;
   text-align: center;
   box-sizing: border-box;
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--escala-texto, 1));
   font-weight: 700;
-  color: #1a9ecf;
+  color: #14789d;
   text-decoration: none;
-  border: 1.5px solid #1a9ecf;
+  border: 1.5px solid #14789d;
   border-radius: 8px;
   padding: 6px 12px;
   white-space: nowrap;
@@ -141,9 +141,9 @@
   min-width: 110px;
   text-align: center;
   box-sizing: border-box;
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--escala-texto, 1));
   font-weight: 700;
-  color: #e03;
+  color: #c0261c;
   background: transparent;
   border: 1.5px solid #f3c9c5;
   border-radius: 8px;
@@ -157,14 +157,14 @@
 /* ---------- SOLICITUDES DE RESERVA ---------- */
 .mp-requests { margin-top: 18px; border-top: 1px solid #f0f0f0; padding-top: 16px; }
 .mp-requests-title {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--escala-texto, 1));
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: .04em;
-  color: #999;
+  color: #6b6b6b;
   margin: 0 0 12px;
 }
-.mp-empty-requests { font-size: 13.5px; color: #999; font-style: italic; }
+.mp-empty-requests { font-size: calc(13.5px * var(--escala-texto, 1)); color: #6b6b6b; font-style: italic; }
 
 .mp-request-row {
   display: flex;
@@ -178,37 +178,37 @@
 .mp-request-row:last-child { margin-bottom: 0; }
 
 .mp-request-body { flex: 1; min-width: 0; }
-.mp-request-name { font-size: 13.5px; font-weight: 700; color: #1c1c1c; }
-.mp-request-meta { font-size: 12.5px; color: #888; margin-top: 2px; }
-.mp-request-contact { font-size: 12px; color: #666; margin-top: 4px; }
-.mp-request-contact a { color: #1a9ecf; text-decoration: none; }
+.mp-request-name { font-size: calc(13.5px * var(--escala-texto, 1)); font-weight: 700; color: #1c1c1c; }
+.mp-request-meta { font-size: calc(12.5px * var(--escala-texto, 1)); color: #6b6b6b; margin-top: 2px; }
+.mp-request-contact { font-size: calc(12px * var(--escala-texto, 1)); color: #666; margin-top: 4px; }
+.mp-request-contact a { color: #14789d; text-decoration: none; }
 .mp-request-contact a:hover { text-decoration: underline; }
 
 .mp-request-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex-shrink: 0; }
 
 .mp-badge {
   display: inline-block;
-  font-size: 11.5px;
+  font-size: calc(11.5px * var(--escala-texto, 1));
   font-weight: 700;
   padding: 4px 10px;
   border-radius: 20px;
   white-space: nowrap;
 }
-.mp-badge.is-pendiente { background: #fff4e0; color: #b4780a; }
-.mp-badge.is-aprobada  { background: #e4f7ea; color: #17874a; }
+.mp-badge.is-pendiente { background: #fff4e0; color: #8a5a00; }
+.mp-badge.is-aprobada  { background: #e4f7ea; color: #13703c; }
 .mp-badge.is-rechazada { background: #fdeceb; color: #c0261c; }
 
 .mp-request-buttons { display: flex; gap: 6px; }
 .mp-btn-mini {
   font-family: inherit;
-  font-size: 11.5px;
+  font-size: calc(11.5px * var(--escala-texto, 1));
   font-weight: 700;
   padding: 5px 10px;
   border-radius: 8px;
   cursor: pointer;
   border: 1.5px solid transparent;
 }
-.mp-btn-mini.is-aceptar { color: #17874a; border-color: #bfe8cf; background: #fff; }
+.mp-btn-mini.is-aceptar { color: #13703c; border-color: #bfe8cf; background: #fff; }
 .mp-btn-mini.is-aceptar:hover, .mp-btn-mini.is-aceptar.is-current { background: #e4f7ea; }
 .mp-btn-mini.is-rechazar { color: #c0261c; border-color: #f3c9c5; background: #fff; }
 .mp-btn-mini.is-rechazar:hover, .mp-btn-mini.is-rechazar.is-current { background: #fdeceb; }
@@ -219,20 +219,20 @@
   border-radius: 14px;
   padding: 50px 20px;
   text-align: center;
-  color: #888;
-  font-size: 14px;
+  color: #6b6b6b;
+  font-size: calc(14px * var(--escala-texto, 1));
 }
 .mp-empty a {
   display: inline-block;
   margin-top: 14px;
   color: #fff;
-  background: #1a9ecf;
+  background: #14789d;
   font-weight: 700;
   text-decoration: none;
   padding: 10px 22px;
   border-radius: 24px;
 }
-.mp-empty a:hover { background: #1589b6; }
+.mp-empty a:hover { background: #0f6f96; }
 
 /* ---------- MODAL DE CONFIRMACIÓN (eliminar publicación) ---------- */
 .mp-overlay {
@@ -256,16 +256,16 @@
 .mp-modal-icon {
   width: 52px; height: 52px; border-radius: 50%;
   background: #fdeceb; color: #c0261c;
-  font-size: 22px;
+  font-size: calc(22px * var(--escala-texto, 1));
   display: flex; align-items: center; justify-content: center;
   margin: 0 auto 16px;
 }
-.mp-modal-title { font-size: 17px; font-weight: 800; color: #1c1c1c; margin: 0 0 8px; }
-.mp-modal-text { font-size: 13.5px; color: #777; margin: 0 0 22px; line-height: 1.5; }
+.mp-modal-title { font-size: calc(17px * var(--escala-texto, 1)); font-weight: 800; color: #1c1c1c; margin: 0 0 8px; }
+.mp-modal-text { font-size: calc(13.5px * var(--escala-texto, 1)); color: #6b6b6b; margin: 0 0 22px; line-height: 1.5; }
 .mp-modal-buttons { display: flex; gap: 10px; justify-content: center; }
 .mp-modal-btn-outline, .mp-modal-btn-danger {
   font-family: inherit;
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--escala-texto, 1));
   font-weight: 700;
   padding: 9px 18px;
   border-radius: 24px;

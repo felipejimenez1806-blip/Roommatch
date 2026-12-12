@@ -272,8 +272,9 @@ form.addEventListener("submit", async (evento) => {
     mostrarToast("Cuenta creada correctamente");
     form.reset();
 
+    // Tras crear la cuenta se vuelve al login de Java (no al de Laravel).
     setTimeout(() => {
-      window.location.href = appUrl("/login");
+      window.location.href = "http://localhost:8080/login";
     }, 1500);
   } catch (error) {
     setCargando(false);

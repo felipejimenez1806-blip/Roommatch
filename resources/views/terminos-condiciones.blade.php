@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Roommatch | Términos y condiciones</title>
   @vite('resources/css/pages/terminos.css')
+@include('partials.a11y-head')
 </head>
 <body>
+@include('partials.a11y-body')
 
   <header class="terminos-header">
     <a href="{{ route('index') }}" class="terminos-logo-link">
@@ -14,7 +16,7 @@
     </a>
   </header>
 
-  <main class="terminos-wrapper">
+  <main id="contenido-principal" tabindex="-1" class="terminos-wrapper">
     <div class="terminos-card">
 
       <h1>Términos y condiciones</h1>

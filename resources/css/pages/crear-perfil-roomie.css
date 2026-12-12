@@ -38,8 +38,8 @@
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  color: #888;
-  font-size: 12.5px;
+  color: #6b6b6b;
+  font-size: calc(12.5px * var(--escala-texto, 1));
   font-weight: 700;
   text-align: center;
   padding: 0 18px;
@@ -55,15 +55,15 @@
   border-radius: 50%;
   border: none;
   background: rgba(255,255,255,.92);
-  color: #e03;
-  font-size: 14px;
+  color: #c0261c;
+  font-size: calc(14px * var(--escala-texto, 1));
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.cpr-photo-hint { font-size: 12.5px; color: #999; text-align: center; max-width: 380px; }
+.cpr-photo-hint { font-size: calc(12.5px * var(--escala-texto, 1)); color: #6b6b6b; text-align: center; max-width: 380px; }
 
 /* ---------- TARJETA DE RESUMEN (paso final) ---------- */
 .cpr-summary-card {
@@ -89,18 +89,18 @@
   position: absolute;
   bottom: -2px;
   right: -2px;
-  background: #1a9ecf;
+  background: #14789d;
   color: #fff;
-  font-size: 11px;
+  font-size: calc(11px * var(--escala-texto, 1));
   font-weight: 800;
   padding: 2px 7px;
   border-radius: 20px;
   border: 2px solid #fff;
 }
 .cpr-summary-body { flex: 1; min-width: 0; }
-.cpr-summary-title { font-size: 16px; font-weight: 800; color: #1c1c1c; margin: 0 0 4px; }
-.cpr-summary-sub { font-size: 13px; color: #888; margin: 0 0 10px; }
-.cpr-summary-price { font-size: 16px; font-weight: 800; color: #1a9ecf; }
+.cpr-summary-title { font-size: calc(16px * var(--escala-texto, 1)); font-weight: 800; color: #1c1c1c; margin: 0 0 4px; }
+.cpr-summary-sub { font-size: calc(13px * var(--escala-texto, 1)); color: #6b6b6b; margin: 0 0 10px; }
+.cpr-summary-price { font-size: calc(16px * var(--escala-texto, 1)); font-weight: 800; color: #14789d; }
 
 /* ---------- RESPONSIVE (propio de este wizard) ---------- */
 @media (max-width: 480px) {

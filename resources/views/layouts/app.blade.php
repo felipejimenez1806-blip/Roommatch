@@ -14,12 +14,16 @@
 @vite('resources/css/index.css')
 @vite('resources/css/nav.css')
 @stack('css')
+@include('partials.a11y-head')
 </head>
 <body>
+@include('partials.a11y-body')
 
 @include('partials.nav')
 
+<main id="contenido-principal" class="rm-principal" tabindex="-1">
 @yield('content')
+</main>
 
 @include('partials.footer')
 

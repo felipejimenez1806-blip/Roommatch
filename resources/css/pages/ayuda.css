@@ -1,6 +1,6 @@
 /* ============================================================
    AYUDA — centro de ayuda (búsqueda + categorías + acordeón FAQ)
-   Reutiliza tokens de index.css (color #1a9ecf, radios, sombras,
+   Reutiliza tokens de index.css (color #14789d, radios, sombras,
    .search-wrap/.search-bar/.section/.section-title/.btn-custom).
    ============================================================ */
 
@@ -9,12 +9,12 @@
   margin: 20px 40px 0;
   padding: 36px 40px;
   border-radius: 18px;
-  background: linear-gradient(135deg, #1a9ecf 0%, #0f6f96 100%);
+  background: linear-gradient(135deg, #14789d 0%, #0f6f96 100%);
   color: #fff;
   text-align: center;
 }
-.help-hero h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
-.help-hero p { font-size: 14px; opacity: .9; margin-bottom: 22px; }
+.help-hero h1 { font-size: calc(28px * var(--escala-texto, 1)); font-weight: 800; margin-bottom: 6px; }
+.help-hero p { font-size: calc(14px * var(--escala-texto, 1)); opacity: .9; margin-bottom: 22px; }
 .help-search-wrap { margin: 0 auto; max-width: 560px; }
 .help-hero .search-bar { box-shadow: 0 4px 24px rgba(0,0,0,.18); }
 
@@ -30,24 +30,24 @@
   border: 1.5px solid #ececec;
   background: #fff;
   color: #444;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   font-weight: 600;
   text-decoration: none;
   transition: border-color .2s, color .2s, background .2s;
 }
 .help-cat-chip:hover,
 .help-cat-chip.active {
-  border-color: #1a9ecf;
-  color: #1a9ecf;
+  border-color: #14789d;
+  color: #14789d;
   background: #f2f9fc;
 }
 
 /* ── GRUPOS / ACORDEÓN ── */
 .help-group { margin-bottom: 28px; scroll-margin-top: 74px; }
 .help-group-title {
-  font-size: 14px;
+  font-size: calc(14px * var(--escala-texto, 1));
   font-weight: 700;
-  color: #1a9ecf;
+  color: #14789d;
   margin-bottom: 10px;
 }
 
@@ -69,7 +69,7 @@
   border: none;
   background: transparent;
   text-align: left;
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--escala-texto, 1));
   font-weight: 600;
   color: #222;
   cursor: pointer;
@@ -97,7 +97,7 @@
 .help-item.open .help-answer { max-height: 240px; }
 .help-answer p {
   padding: 0 16px 14px;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   line-height: 1.55;
   color: #666;
 }
@@ -107,8 +107,8 @@
 .help-no-results {
   text-align: center;
   padding: 30px 20px;
-  color: #888;
-  font-size: 14px;
+  color: #6b6b6b;
+  font-size: calc(14px * var(--escala-texto, 1));
 }
 
 /* ── CTA CONTACTO ── */
@@ -126,13 +126,13 @@
   gap: 20px;
   flex-wrap: wrap;
 }
-.help-cta-title { font-size: 15px; font-weight: 700; color: #111; }
-.help-cta-text { font-size: 13px; color: #666; margin-top: 2px; }
+.help-cta-title { font-size: calc(15px * var(--escala-texto, 1)); font-weight: 700; color: #111; }
+.help-cta-text { font-size: calc(13px * var(--escala-texto, 1)); color: #666; margin-top: 2px; }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 860px) {
   .help-hero { margin: 16px 20px 0; padding: 28px 20px; }
-  .help-hero h1 { font-size: 22px; }
+  .help-hero h1 { font-size: calc(22px * var(--escala-texto, 1)); }
   .help-cta-wrap { padding: 8px 20px 32px; }
   .help-cta { padding: 18px 20px; }
 }

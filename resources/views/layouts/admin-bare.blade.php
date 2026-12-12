@@ -13,8 +13,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 @vite('resources/css/index.css')
 @stack('css')
+@include('partials.a11y-head')
 </head>
 <body>
+@include('partials.a11y-body')
 
 {{--
   A propósito SIN @include('partials.admin-nav') aquí: esos botones del
@@ -28,7 +30,9 @@
   pestañas. Cada vista con este layout trae su propio enlace "volver
   al panel" si lo necesita.
 --}}
+<main id="contenido-principal" class="rm-principal" tabindex="-1">
 @yield('content')
+</main>
 
 {{-- nav.js sigue haciendo falta: aplica el auto-logout por inactividad
      también en esta pantalla (crear una cuenta admin es sensible, no

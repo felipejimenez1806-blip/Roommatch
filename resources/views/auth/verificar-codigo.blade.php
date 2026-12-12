@@ -8,12 +8,14 @@
   <title>Roommatch | Verificar código</title>
   @vite('resources/css/pages/login.css')
   @vite('resources/css/pages/recuperar-password.css')
+@include('partials.a11y-head')
 </head>
 <body>
+@include('partials.a11y-body')
 
   <div class="fondo-overlay"></div>
 
-  <main class="login-wrapper">
+  <main id="contenido-principal" tabindex="-1" class="login-wrapper">
     <div class="login-card">
 
       <header class="login-header">
@@ -27,13 +29,13 @@
 
       <form id="codigoForm" class="login-form" novalidate>
 
-        <div class="codigo-grupo" id="codigoGrupo">
-          <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="0" autocomplete="one-time-code">
-          <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="1">
-          <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="2">
-          <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="3">
-          <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="4">
-          <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="5">
+        <div class="codigo-grupo" id="codigoGrupo" role="group" aria-labelledby="descripcionCorreo">
+          <input type="text" inputmode="numeric" aria-label="Dígito 1 de 6" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="0" autocomplete="one-time-code">
+          <input type="text" inputmode="numeric" aria-label="Dígito 2 de 6" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="1">
+          <input type="text" inputmode="numeric" aria-label="Dígito 3 de 6" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="2">
+          <input type="text" inputmode="numeric" aria-label="Dígito 4 de 6" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="3">
+          <input type="text" inputmode="numeric" aria-label="Dígito 5 de 6" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="4">
+          <input type="text" inputmode="numeric" aria-label="Dígito 6 de 6" pattern="[0-9]*" maxlength="1" class="codigo-casilla" data-index="5">
         </div>
         <p class="field-error" id="codigoError" style="text-align:center;"></p>
 

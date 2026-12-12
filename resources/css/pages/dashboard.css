@@ -53,7 +53,7 @@
   border: none;
   background: transparent;
   color: #333;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   font-weight: 500;
   text-decoration: none;
   cursor: pointer;
@@ -63,11 +63,11 @@
 .user-dropdown a:hover,
 .user-dropdown button:hover {
   background: #f2f9fc;
-  color: #1a9ecf;
+  color: #14789d;
 }
 
 .user-dropdown #logoutBtn {
-  color: #e03;
+  color: #c0261c;
   border-top: 1px solid #ececec;
   margin-top: 4px;
   padding-top: 10px;
@@ -75,5 +75,5 @@
 
 .user-dropdown #logoutBtn:hover {
   background: #fdeceb;
-  color: #e03;
+  color: #c0261c;
 }

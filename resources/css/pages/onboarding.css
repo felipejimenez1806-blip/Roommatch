@@ -329,7 +329,7 @@ body {
 }
 
 .input-group select:invalid {
-  color: #98a2ae;
+  color: #6b6b6b;
 }
 
 .field-error {
@@ -380,7 +380,7 @@ body {
 }
 
 .onb-select-value.is-placeholder {
-  color: #98a2ae;
+  color: #6b6b6b;
 }
 
 .onb-select-chevron {

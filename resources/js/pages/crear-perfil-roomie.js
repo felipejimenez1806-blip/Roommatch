@@ -139,7 +139,7 @@ function campoSelect({ key, label, opciones, placeholder = "Selecciona una opci�
   const itemsOpciones = opciones.map(([v, txt]) => `
     <li class="cp-select-option${esc(valorActual === v ? " is-selected" : "")}" role="option" tabindex="-1" data-value="${esc(v.toString())}">
       <span>${esc(txt)}</span>
-      <svg class="cp-select-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+      <svg aria-hidden="true" focusable="false" class="cp-select-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
     </li>`).join("");
 
   return `
@@ -148,7 +148,7 @@ function campoSelect({ key, label, opciones, placeholder = "Selecciona una opci�
       <div class="cp-select" data-select="${esc(key)}">
         <button type="button" class="cp-select-trigger" id="cpr_${esc(key)}" data-select-trigger aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cpr_${esc(key)}_label">
           <span class="cp-select-value${esc(opcionSeleccionada ? "" : " is-placeholder")}" data-select-value>${esc(textoActual)}</span>
-          <svg class="cp-select-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          <svg aria-hidden="true" focusable="false" class="cp-select-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
         </button>
         <ul class="cp-select-menu" role="listbox" data-select-menu hidden>
           ${itemPlaceholder}
@@ -542,7 +542,7 @@ function pintarFotoCircle() {
     circle.classList.remove("has-photo");
     circle.innerHTML = `
       <span class="cpr-photo-placeholder">
-        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         Agregar foto
       </span>`;
     circle.onclick = () => document.getElementById("cprFotoInput").click();
@@ -591,9 +591,9 @@ function renderResumen() {
         <span class="cpr-summary-badge">${esc(modoEdicion ? "Editado" : "Nuevo")}</span>
       </div>
       <div class="cpr-summary-body">
-        <p class="cpr-summary-title">${esc(usuarioActual.nombre || "Tu perfil")} <span style="color:#888;font-weight:600;">· ${esc(estado.edad)} años</span></p>
+        <p class="cpr-summary-title">${esc(usuarioActual.nombre || "Tu perfil")} <span style="color:#6b6b6b;font-weight:600;">· ${esc(estado.edad)} años</span></p>
         <p class="cpr-summary-sub">${esc(estado.ocupacion)} · Busca en ${esc(estado.zona)}, ${esc(estado.ciudad)}</p>
-        <p class="cpr-summary-price">${esc(formatCOP(estado.presupuesto))} <span style="color:#888;font-weight:600;font-size:12px;">presupuesto/mes</span></p>
+        <p class="cpr-summary-price">${esc(formatCOP(estado.presupuesto))} <span style="color:#6b6b6b;font-weight:600;font-size:calc(12px * var(--escala-texto, 1));">presupuesto/mes</span></p>
       </div>
     </div>
 
@@ -723,7 +723,7 @@ function renderExito() {
   cprPage.innerHTML = `
     <div class="cp-success">
       <div class="cp-success-icon">
-        <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
       </div>
       <h1>${esc(modoEdicion ? "¡Tu perfil fue actualizado!" : "¡Tu perfil de roomie fue publicado!")}</h1>
       <p>${esc(modoEdicion ? "Los cambios ya son visibles" : "Ya apareces")} en Roomies para que te encuentren en ${esc(estado.zona)}, ${esc(estado.ciudad)}.</p>

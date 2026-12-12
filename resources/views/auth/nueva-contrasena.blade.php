@@ -8,12 +8,14 @@
   <title>Roommatch | Nueva contraseña</title>
   @vite('resources/css/pages/login.css')
   @vite('resources/css/pages/recuperar-password.css')
+@include('partials.a11y-head')
 </head>
 <body>
+@include('partials.a11y-body')
 
   <div class="fondo-overlay"></div>
 
-  <main class="login-wrapper">
+  <main id="contenido-principal" tabindex="-1" class="login-wrapper">
     <div class="login-card">
 
       <header class="login-header">
@@ -25,18 +27,18 @@
 
         <div class="input-group" id="passwordGroup">
           <span class="icon">
-            <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           </span>
-          <input type="password" id="password" name="password" placeholder="Nueva contraseña" autocomplete="new-password" required>
+          <input aria-label="Nueva contraseña" type="password" id="password" name="password" placeholder="Nueva contraseña" autocomplete="new-password" required>
           <button type="button" class="toggle-password" id="togglePassword">Mostrar</button>
         </div>
         <p class="field-error" id="passwordError"></p>
 
         <div class="input-group" id="passwordConfirmGroup">
           <span class="icon">
-            <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           </span>
-          <input type="password" id="passwordConfirm" name="password_confirmation" placeholder="Confirmar contraseña" autocomplete="new-password" required>
+          <input aria-label="Confirmar contraseña" type="password" id="passwordConfirm" name="password_confirmation" placeholder="Confirmar contraseña" autocomplete="new-password" required>
         </div>
         <p class="field-error" id="passwordConfirmError"></p>
 

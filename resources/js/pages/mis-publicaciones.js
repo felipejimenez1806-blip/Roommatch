@@ -118,7 +118,7 @@ function renderPublicaciones() {
           <p class="mp-pub-title">${esc(pub.titulo)}</p>
           <p class="mp-pub-sub">${esc(pub.tipo_espacio)} · ${esc(pub.zona)}, ${esc(pub.ciudad)}</p>
           <span class="mp-pub-price">${esc(formatCOP(pub.precio))} / mes</span>
-          <select class="mp-estado-select is-${esc(pub.estado_inmueble)}" data-estado-select="${esc(pub.id)}">
+          <select class="mp-estado-select is-${esc(pub.estado_inmueble)}" aria-label="Estado de la publicación" data-estado-select="${esc(pub.id)}">
             ${Object.entries(ETIQUETAS_ESTADO_INMUEBLE).map(([valor, etiqueta]) => `
               <option value="${esc(valor)}"${esc(pub.estado_inmueble === valor ? " selected" : "")}>${esc(etiqueta)}</option>
             `).join("")}
@@ -314,7 +314,7 @@ function renderRoomie() {
         <div class="mp-pub-body">
           <p class="mp-pub-title">${esc(usuarioActual.nombre || "Mi perfil de roomie")}</p>
           <p class="mp-pub-sub">${esc(miPerfilRoomie.zona || "")}${esc(miPerfilRoomie.zona && miPerfilRoomie.ciudad ? ", " : "")}${esc(miPerfilRoomie.ciudad || "")}</p>
-          <select class="mp-estado-select is-${esc(miPerfilRoomie.estado_busqueda)}" id="mpEstadoRoomieSelect">
+          <select class="mp-estado-select is-${esc(miPerfilRoomie.estado_busqueda)}" id="mpEstadoRoomieSelect" aria-label="Estado de búsqueda de tu perfil de roomie">
             ${Object.entries(ETIQUETAS_ESTADO_BUSQUEDA).map(([valor, etiqueta]) => `
               <option value="${esc(valor)}"${esc(miPerfilRoomie.estado_busqueda === valor ? " selected" : "")}>${esc(etiqueta)}</option>
             `).join("")}
@@ -499,7 +499,7 @@ function inyectarEstiloResaltado() {
   style.id = "mpEstiloResaltado";
   style.textContent = `
     .mp-request-row.is-resaltada {
-      outline: 2px solid #1a9ecf;
+      outline: 2px solid #14789d;
       outline-offset: 2px;
       border-radius: 10px;
       animation: mpParpadeo 1.4s ease 2;

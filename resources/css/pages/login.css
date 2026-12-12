@@ -145,7 +145,7 @@ body {
 }
 
 .input-group input::placeholder {
-  color: #98a2ae;
+  color: #6b6b6b;
 }
 
 .toggle-password {
@@ -182,7 +182,7 @@ body {
 }
 
 .form-message.success {
-  color: #1c8a4c;
+  color: #13703c;
 }
 
 .btn-primary {
