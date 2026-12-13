@@ -300,7 +300,7 @@ function renderPublicacion(item, favoritoActivo) {
           <div class="pub-price">${esc(formatCOP(item.precio))} <span>/ mes</span></div>
           <div class="pub-price-note">${esc(item.caracteristicas?.detalles_incluidos ? "Servicios incluidos" : "Servicios según se indique en la descripción")}</div>
           ${esPropiaPublicacion
-            ? `<p class="pub-login-note">Esta es tu publicación — <a href="${esc(appUrl('/mis-publicaciones'))}" style="color:#1a9ecf;font-weight:700;">gestiona las solicitudes aquí →</a></p>`
+            ? `<p class="pub-login-note">Esta es tu publicación — <a href="${esc(appUrl('/mis-publicaciones'))}" style="color:#14789d;font-weight:700;">gestiona las solicitudes aquí →</a></p>`
             : (item.estado_inmueble && item.estado_inmueble !== "disponible"
                 ? `<button type="button" class="pub-cta is-disabled" disabled>No disponible</button>`
                 : `<button type="button" class="pub-cta" id="reservarBtn">Solicitar reserva</button>`)}

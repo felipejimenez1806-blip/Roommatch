@@ -192,7 +192,7 @@ function renderReserva(item) {
               <div class="res-hora-picker" id="horaVisitaPicker">
                 <button type="button" class="res-hora-trigger" id="horaVisitaTrigger">
                   <span id="horaVisitaTriggerLabel">Selecciona una hora</span>
-                  <svg class="res-hora-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                  <svg aria-hidden="true" focusable="false" class="res-hora-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
                 </button>
                 <input type="hidden" id="horaVisita" value=""/>
                 <div class="res-hora-panel" id="horaVisitaPanel" hidden>

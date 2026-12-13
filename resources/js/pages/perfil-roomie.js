@@ -263,7 +263,7 @@ function renderPerfil(item, favoritoActivo) {
           <div class="rp-price">${esc(formatCOP(item.presupuesto))} <span>/ mes</span></div>
           <div class="rp-price-note">Presupuesto máximo declarado por ${esc(item.nombre.split(" ")[0])}</div>
           ${esPropioPerfil
-            ? `<p class="rp-login-note">Este es tu perfil de roomie — <a href="${esc(appUrl('/mis-publicaciones'))}" style="color:#1a9ecf;font-weight:700;">gestiona las solicitudes aquí →</a></p>`
+            ? `<p class="rp-login-note">Este es tu perfil de roomie — <a href="${esc(appUrl('/mis-publicaciones'))}" style="color:#14789d;font-weight:700;">gestiona las solicitudes aquí →</a></p>`
             : (item.estado_busqueda && item.estado_busqueda !== "buscando"
                 ? `<button type="button" class="rp-cta is-disabled" disabled>No disponible</button>`
                 : `<button type="button" class="rp-cta" id="agendarCitaBtn">📅 Agendar cita para conocerse</button>`)}

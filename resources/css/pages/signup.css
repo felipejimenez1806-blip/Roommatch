@@ -146,7 +146,7 @@ body {
 }
 
 .input-group input::placeholder {
-  color: #98a2ae;
+  color: #6b6b6b;
 }
 
 .input-group select {
@@ -169,7 +169,7 @@ body {
 }
 
 .input-group select:invalid {
-  color: #98a2ae;
+  color: #6b6b6b;
 }
 
 .input-group select option {
@@ -273,13 +273,13 @@ body {
 }
 
 .password-checklist li.is-valid {
-  color: #1c8a4c;
+  color: #13703c;
 }
 
 .password-checklist li.is-valid::before {
   content: "✓";
   font-weight: 700;
-  color: #1c8a4c;
+  color: #13703c;
 }
 
 /* --- Checkbox: Acepto los términos y condiciones ---
@@ -341,7 +341,7 @@ body {
 }
 
 .form-message.success {
-  color: #1c8a4c;
+  color: #13703c;
 }
 
 .btn-primary {

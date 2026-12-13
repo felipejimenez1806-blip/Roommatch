@@ -146,7 +146,7 @@ function campoSelect({ key, label, opciones, placeholder = "Selecciona una opci�
   const itemsOpciones = opciones.map(([v, txt]) => `
     <li class="cp-select-option${esc(valorActual === v ? " is-selected" : "")}" role="option" tabindex="-1" data-value="${esc(v.toString())}">
       <span>${esc(txt)}</span>
-      <svg class="cp-select-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+      <svg aria-hidden="true" focusable="false" class="cp-select-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
     </li>`).join("");
 
   return `
@@ -155,7 +155,7 @@ function campoSelect({ key, label, opciones, placeholder = "Selecciona una opci�
       <div class="cp-select" data-select="${esc(key)}">
         <button type="button" class="cp-select-trigger" id="cp_${esc(key)}" data-select-trigger aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cp_${esc(key)}_label">
           <span class="cp-select-value${esc(opcionSeleccionada ? "" : " is-placeholder")}" data-select-value>${esc(textoActual)}</span>
-          <svg class="cp-select-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          <svg aria-hidden="true" focusable="false" class="cp-select-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
         </button>
         <ul class="cp-select-menu" role="listbox" data-select-menu hidden>
           ${itemPlaceholder}
@@ -312,14 +312,14 @@ function renderPaso0() {
     <div class="cp-choice-grid">
       <button type="button" class="cp-choice-card" id="choiceEspacio">
         <span class="cp-choice-icon">
-          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
         </span>
         <p class="cp-choice-title">Publicar un espacio</p>
         <p class="cp-choice-desc">Ofrece una habitación, apartamento, casa o estudio para que otros usuarios lo encuentren.</p>
       </button>
       <button type="button" class="cp-choice-card" id="choiceRoomie">
         <span class="cp-choice-icon">
-          <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
         </span>
         <p class="cp-choice-title">Publicarme como roomie</p>
         <p class="cp-choice-desc">Crea tu perfil para que otros oferentes o buscadores te encuentren como compañero/a.</p>
@@ -631,7 +631,7 @@ function pintarGridFotos() {
 
   const addBtn = estado.imagenes.length < MAX_FOTOS ? `
     <button type="button" class="cp-photo-add" id="cpAddFoto">
-      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
       Agregar foto
     </button>` : "";
 
@@ -865,7 +865,7 @@ function renderExito() {
   cpPage.innerHTML = `
     <div class="cp-success">
       <div class="cp-success-icon">
-        <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
       </div>
       <h1>${esc(modoEdicion ? "¡Publicación actualizada!" : "¡Publicación creada!")}</h1>
       <p>Tu publicación ${esc(modoEdicion ? "ya refleja los cambios" : "ya está visible")} para otros usuarios.</p>

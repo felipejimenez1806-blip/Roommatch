@@ -15,8 +15,10 @@
      incluye aquí porque es del navbar de cliente, que esta zona no usa. --}}
 @vite('resources/css/index.css')
 @stack('css')
+@include('partials.a11y-head')
 </head>
 <body>
+@include('partials.a11y-body')
 
 {{-- El sidebar es parte del layout, no de cada vista: cuando dividas
      el panel en rutas separadas (/admin/usuarios, /admin/reportes...),
@@ -25,7 +27,7 @@
 <div class="prf-page">
   @include('partials.admin-nav')
 
-  <main class="prf-content">
+  <main class="prf-content" id="contenido-principal" tabindex="-1">
     @yield('content')
   </main>
 </div>
@@ -33,9 +35,9 @@
 <!-- Modal genérico y toast: compartidos por todos los paneles admin,
      por eso viven en el layout y no repetidos en cada vista. -->
 <div class="adm-modal-overlay" id="admModalOverlay" hidden>
-  <div class="adm-modal" id="admModal"></div>
+  <div class="adm-modal" id="admModal" role="dialog" aria-modal="true" aria-label="Ventana de confirmación"></div>
 </div>
-<div class="adm-toast" id="admToast"></div>
+<div class="adm-toast" id="admToast" role="status" aria-live="polite"></div>
 
 {{-- nav.js sigue haciendo falta: expone window.RoommatchNav.cerrarSesion()
      (usado por #admLogoutBtn en admin.js) y el auto-logout por

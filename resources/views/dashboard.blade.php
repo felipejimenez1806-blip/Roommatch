@@ -20,7 +20,7 @@
 <!-- SEARCH BAR -->
 <div class="search-wrap">
   <div class="search-bar">
-    <input type="text" id="searchInput" placeholder="¿Dónde quieres quedarte? (zona o tipo)"/>
+    <input aria-label="Buscar habitaciones por zona" type="text" id="searchInput" placeholder="¿Dónde quieres quedarte? (zona o tipo)"/>
     <button class="search-btn" id="searchBtn">&#8594;</button>
   </div>
 </div>

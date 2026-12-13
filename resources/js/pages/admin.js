@@ -112,7 +112,7 @@ function inicializarUsarComoClienteAdmin() {
   btn.id = "admUsarClienteBtn";
   btn.className = logoutBtn.className;
   // Ícono de usuario con "+" (agregar el rol de cliente), mismo estilo que el resto del panel.
-  btn.innerHTML = `<svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6"/><path d="M22 11h-6"/></svg>Usar también como cliente`;
+  btn.innerHTML = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6"/><path d="M22 11h-6"/></svg>Usar también como cliente`;
   btn.style.marginBottom = "8px";
 
   logoutBtn.insertAdjacentElement("beforebegin", btn);
@@ -134,7 +134,7 @@ function inicializarCambiarRolAdmin() {
   btn.id = "admCambiarRolBtn";
   btn.className = logoutBtn.className;
   // Mismo ícono (flechas de intercambio) que el botón del panel de moderación.
-  btn.innerHTML = `<svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>Cambiar de rol`;
+  btn.innerHTML = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>Cambiar de rol`;
   btn.style.marginBottom = "8px";
 
   logoutBtn.insertAdjacentElement("beforebegin", btn);
@@ -335,7 +335,7 @@ function abrirModalBloqueo(id, nombre) {
   abrirModal(`
     <button class="adm-modal-close" type="button" id="admModalCloseBtn">&times;</button>
     <p class="adm-modal-title">Bloquear a ${esc(nombre)}</p>
-    <textarea class="adm-modal-textarea" id="admMotivoBloqueo" placeholder="Motivo del bloqueo (ej. incumplimiento de las normas de la comunidad)..."></textarea>
+    <textarea aria-label="Motivo del bloqueo (ej. incumplimiento de las normas de la comunidad)" class="adm-modal-textarea" id="admMotivoBloqueo" placeholder="Motivo del bloqueo (ej. incumplimiento de las normas de la comunidad)..."></textarea>
     <p class="adm-modal-error" id="admBloqueoError"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="admCancelarBloqueo">Cancelar</button>
@@ -611,7 +611,7 @@ async function abrirModalPublicacion(id) {
       <dt>Ambiente</dt><dd>${esc(c.ambiente_hogar || "—")}</dd>
       <dt>Nº habitantes</dt><dd>${esc(c.numero_habitantes ?? "—")}</dd>
     </dl>
-    <p style="font-size:13.5px;color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
+    <p style="font-size:calc(13.5px * var(--escala-texto, 1));color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="admCerrarDetallePub">Cerrar</button>
       <button type="button" class="adm-row-btn is-danger" id="admEliminarDesdeModal">Eliminar publicación</button>
@@ -630,7 +630,7 @@ function confirmarEliminarPublicacion(id, titulo) {
     <button class="adm-modal-close" type="button" id="admModalCloseBtn">&times;</button>
     <p class="adm-modal-title">¿Eliminar esta publicación?</p>
     <p class="adm-modal-sub">"${esc(titulo)}" dejará de verse en el sitio y el propietario recibirá una notificación. El registro no se borra de la base de datos: puedes restaurarla después desde el filtro "Eliminadas" si fue un error.</p>
-    <textarea class="adm-modal-textarea" id="admMotivoEliminarPub" maxlength="255" placeholder="Motivo (opcional). Lo verá el propietario y queda en la auditoría."></textarea>
+    <textarea aria-label="Motivo (opcional). Lo verá el propietario y queda en la auditoría." class="adm-modal-textarea" id="admMotivoEliminarPub" maxlength="255" placeholder="Motivo (opcional). Lo verá el propietario y queda en la auditoría."></textarea>
     <p class="adm-modal-sub" id="admEliminarPubError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="admCancelarEliminarPub">Cancelar</button>
@@ -791,7 +791,7 @@ async function abrirModalRoomie(id) {
       <dt>Fumador</dt><dd>${esc(c.fumador ? "Sí" : "No")}</dd>
       <dt>Tiene mascota</dt><dd>${esc(c.tiene_mascota ? "Sí" : "No")}</dd>
     </dl>
-    <p style="font-size:13.5px;color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
+    <p style="font-size:calc(13.5px * var(--escala-texto, 1));color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="admCerrarDetalleRoomie">Cerrar</button>
       <button type="button" class="adm-row-btn is-danger" id="admEliminarRoomieDesdeModal">Eliminar perfil</button>
@@ -896,7 +896,7 @@ async function renderReportes() {
     return `
     <div class="adm-reporte-card">
       <div class="adm-reporte-icon">
-        <svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L14.7 3.86a2 2 0 0 0-3.4 0z"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L14.7 3.86a2 2 0 0 0-3.4 0z"/></svg>
       </div>
       <div class="adm-reporte-body">
         <div class="adm-reporte-top">
@@ -954,7 +954,7 @@ function abrirModalResolverReporte(r) {
     <button class="adm-modal-close" type="button" id="admModalCloseBtn">&times;</button>
     <p class="adm-modal-title">Resolver reporte</p>
     <p class="adm-modal-sub">${esc(r.motivo)} — ${esc(r.objetivo_titulo || "—")}</p>
-    <p style="font-size:13.5px;color:#555;line-height:1.5;margin:0 0 18px;">${esc(r.descripcion)}</p>
+    <p style="font-size:calc(13.5px * var(--escala-texto, 1));color:#555;line-height:1.5;margin:0 0 18px;">${esc(r.descripcion)}</p>
     ${r.estado === "escalado" && r.nota_escalado ? `<div class="adm-reporte-nota" style="margin:0 0 14px;"><strong>Nota del moderador${r.escalado_por ? ` (${esc(r.escalado_por)})` : ""}:</strong> ${esc(r.nota_escalado)}</div>` : ""}
     <p class="adm-modal-sub" id="admResolverError" style="color:#c0261c;min-height:15px;"></p>
     <div class="adm-modal-buttons">
@@ -989,7 +989,7 @@ function abrirModalDevolverReporte(r) {
     <button class="adm-modal-close" type="button" id="admModalCloseBtn">&times;</button>
     <p class="adm-modal-title">Devolver a moderación</p>
     <p class="adm-modal-sub">${esc(r.motivo)} — ${esc(r.objetivo_titulo || "—")}. El reporte vuelve a "Pendientes" y el moderador que lo escaló recibe tu nota.</p>
-    <textarea class="adm-modal-textarea" id="admNotaDevolver" maxlength="300" placeholder="Nota para el moderador (opcional)..."></textarea>
+    <textarea aria-label="Nota para el moderador (opcional)" class="adm-modal-textarea" id="admNotaDevolver" maxlength="300" placeholder="Nota para el moderador (opcional)..."></textarea>
     <p class="adm-modal-sub" id="admDevolverError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="admCancelarDevolver">Cancelar</button>
@@ -1175,7 +1175,7 @@ async function renderMensajes() {
   cont.innerHTML = mensajes.map((m) => `
     <div class="adm-reporte-card">
       <div class="adm-reporte-icon">
-        <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
       </div>
       <div class="adm-reporte-body">
         <div class="adm-reporte-top">
@@ -1219,7 +1219,7 @@ function abrirModalResponderMensaje(m) {
     <p class="adm-modal-title">Responder a ${esc(m.nombre)}</p>
     <p class="adm-modal-sub">${esc(m.asunto_label)} · ${esc(m.correo)}</p>
     <div class="adm-reporte-nota" style="margin:0 0 14px;"><strong>Su mensaje:</strong> ${esc(m.mensaje)}</div>
-    <textarea class="adm-modal-textarea" id="admTextoRespuesta" maxlength="5000" style="min-height:140px;" placeholder="Escribe la respuesta (mínimo 10 caracteres). Se enviará por correo a ${esc(m.correo)}."></textarea>
+    <textarea class="adm-modal-textarea" id="admTextoRespuesta" aria-label="Respuesta al mensaje" maxlength="5000" style="min-height:140px;" placeholder="Escribe la respuesta (mínimo 10 caracteres). Se enviará por correo a ${esc(m.correo)}."></textarea>
     <p class="adm-modal-sub" id="admResponderError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="admCancelarResponder">Cancelar</button>
@@ -1424,7 +1424,7 @@ async function renderGraficaReportes() {
 
     return `
       <g>
-        ${c.publicacion ? `<rect x="${x}" y="${yPub}" width="${barW}" height="${Math.max(hPub, 2)}" rx="3" fill="#1a9ecf"><title>${c.publicacion} publicación(es) reportada(s) el ${label}</title></rect>` : ""}
+        ${c.publicacion ? `<rect x="${x}" y="${yPub}" width="${barW}" height="${Math.max(hPub, 2)}" rx="3" fill="#14789d"><title>${c.publicacion} publicación(es) reportada(s) el ${label}</title></rect>` : ""}
         ${c.otros ? `<rect x="${x + barW + 4}" y="${yOtros}" width="${barW}" height="${Math.max(hOtros, 2)}" rx="3" fill="#e08a1e"><title>${c.otros} usuario(s)/roomie(s) reportado(s) el ${label}</title></rect>` : ""}
         <text x="${x + anchoGrupo / 2}" y="${altoChart - 4}" font-size="9" fill="#999" text-anchor="middle">${label}</text>
       </g>`;
@@ -1432,10 +1432,10 @@ async function renderGraficaReportes() {
 
   cont.innerHTML = `
     <div class="adm-chart-legend">
-      <span><i style="background:#1a9ecf"></i> Publicaciones</span>
+      <span><i style="background:#14789d"></i> Publicaciones</span>
       <span><i style="background:#e08a1e"></i> Usuarios y roomies</span>
     </div>
-    <svg viewBox="0 0 ${anchoChart} ${altoChart}" class="adm-chart-svg" preserveAspectRatio="xMinYMin meet">
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 ${anchoChart} ${altoChart}" class="adm-chart-svg" preserveAspectRatio="xMinYMin meet">
       ${barras}
     </svg>`;
 }

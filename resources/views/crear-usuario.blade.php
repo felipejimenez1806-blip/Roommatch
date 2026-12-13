@@ -12,13 +12,13 @@
   <div class="admcta-card">
 
     <a href="{{ url('/admin') }}" class="admcta-back">
-      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
       Volver al panel de administración
     </a>
 
     <div class="admcta-header">
       <span class="admcta-badge">
-        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
         Acceso restringido
       </span>
       <h1>Crear usuario</h1>
@@ -30,8 +30,8 @@
       <!-- Campos señuelo: absorben el autocompletado del navegador para
            que no rellene 'correo'/'password' con credenciales guardadas
            de otra cuenta. Nunca deben tener valor real. -->
-      <input class="admcta-decoy" type="text" name="fakeusernameremembered" tabindex="-1" aria-hidden="true" autocomplete="off">
-      <input class="admcta-decoy" type="password" name="fakepasswordremembered" tabindex="-1" aria-hidden="true" autocomplete="new-password">
+      <input class="admcta-decoy" type="text" name="fakeusernameremembered" aria-hidden="true" tabindex="-1" tabindex="-1" aria-hidden="true" autocomplete="off">
+      <input class="admcta-decoy" type="password" name="fakepasswordremembered" aria-hidden="true" tabindex="-1" tabindex="-1" aria-hidden="true" autocomplete="new-password">
 
       <div class="admcta-section">
         <p class="admcta-section-title">Información básica</p>
@@ -46,7 +46,7 @@
           <label for="nombre">Nombre completo</label>
           <div class="admcta-input" id="nombreGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><path d="M20 21v-1a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v1"/><circle cx="12" cy="7" r="4"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20 21v-1a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v1"/><circle cx="12" cy="7" r="4"/></svg>
             </span>
             <input type="text" id="nombre" name="admin_contacto_nombre" placeholder="Ej. Laura Gómez"
               autocomplete="off" readonly onfocus="this.removeAttribute('readonly')">
@@ -58,7 +58,7 @@
           <label for="correo">Correo electrónico</label>
           <div class="admcta-input" id="correoGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </span>
             <input type="email" id="correo" name="admin_contacto_correo" placeholder="correo@roommatch.com"
               autocomplete="off" readonly onfocus="this.removeAttribute('readonly')">
@@ -70,7 +70,7 @@
           <label for="area">Área en la que trabaja</label>
           <div class="admcta-input" id="areaGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
             </span>
             <input type="text" id="area" name="admin_area_trabajo" placeholder="Ej. Soporte, Seguridad" autocomplete="off">
           </div>
@@ -81,7 +81,7 @@
           <label for="cargo">Cargo</label>
           <div class="admcta-input" id="cargoGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
             </span>
             <input type="text" id="cargo" name="admin_cargo" placeholder="Ej. Coordinador de soporte" autocomplete="off">
           </div>
@@ -96,7 +96,7 @@
           <label for="password">Contraseña de la nueva cuenta</label>
           <div class="admcta-input" id="passwordGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
             </span>
             <input type="password" id="password" name="admin_password_nueva" placeholder="Contraseña"
               autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly')">
@@ -117,7 +117,7 @@
           <label for="confirmPassword">Confirmar contraseña</label>
           <div class="admcta-input" id="confirmPasswordGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
             </span>
             <input type="password" id="confirmPassword" name="admin_password_confirmar" placeholder="Repite la contraseña"
               autocomplete="new-password">
@@ -133,7 +133,7 @@
           <label for="passwordActual">Tu contraseña actual</label>
           <div class="admcta-input" id="passwordActualGroup">
             <span class="admcta-icon">
-              <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </span>
             <input type="password" id="passwordActual" name="admin_password_propia" placeholder="Tu contraseña"
               autocomplete="off" readonly onfocus="this.removeAttribute('readonly')">

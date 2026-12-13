@@ -193,7 +193,7 @@ async function renderReportes() {
     return `
     <div class="adm-reporte-card">
       <div class="adm-reporte-icon">
-        <svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L14.7 3.86a2 2 0 0 0-3.4 0z"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L14.7 3.86a2 2 0 0 0-3.4 0z"/></svg>
       </div>
       <div class="adm-reporte-body">
         <div class="adm-reporte-top">
@@ -244,7 +244,7 @@ function abrirModalResolver(r) {
     <button class="adm-modal-close" type="button" id="modCerrarX">&times;</button>
     <p class="adm-modal-title">Resolver reporte</p>
     <p class="adm-modal-sub">${esc(r.motivo)} — ${esc(r.objetivo_titulo || "—")}</p>
-    <p style="font-size:13.5px;color:#555;line-height:1.5;margin:0 0 18px;">${esc(r.descripcion)}</p>
+    <p style="font-size:calc(13.5px * var(--escala-texto, 1));color:#555;line-height:1.5;margin:0 0 18px;">${esc(r.descripcion)}</p>
     <p class="adm-modal-sub" id="modResolverError" style="color:#c0261c;min-height:15px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCancelarResolver">Cancelar</button>
@@ -275,7 +275,7 @@ function abrirModalEscalar(r) {
     <button class="adm-modal-close" type="button" id="modCerrarX">&times;</button>
     <p class="adm-modal-title">Escalar a un administrador</p>
     <p class="adm-modal-sub">${esc(r.motivo)} — ${esc(r.objetivo_titulo || "—")}. Los administradores recibirán una notificación y decidirán (por ejemplo, si hay que bloquear al usuario).</p>
-    <textarea class="adm-modal-textarea" id="modNotaEscalar" maxlength="500" placeholder="Explica por qué lo escalas y qué encontraste (mínimo 10 caracteres)..."></textarea>
+    <textarea aria-label="Explica por qué lo escalas y qué encontraste (mínimo 10 caracteres)" class="adm-modal-textarea" id="modNotaEscalar" maxlength="500" placeholder="Explica por qué lo escalas y qué encontraste (mínimo 10 caracteres)..."></textarea>
     <p class="adm-modal-sub" id="modEscalarError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCancelarEscalar">Cancelar</button>
@@ -402,7 +402,7 @@ async function abrirModalPublicacion(id) {
       <dt>Ambiente</dt><dd>${esc(c.ambiente_hogar || "—")}</dd>
       <dt>Nº habitantes</dt><dd>${esc(c.numero_habitantes ?? "—")}</dd>
     </dl>
-    <p style="font-size:13.5px;color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
+    <p style="font-size:calc(13.5px * var(--escala-texto, 1));color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCerrarDetalle">Cerrar</button>
       <button type="button" class="adm-row-btn is-danger" id="modBajarDesdeDetalle">Bajar publicación</button>
@@ -421,7 +421,7 @@ function abrirModalBajar(id, titulo) {
     <button class="adm-modal-close" type="button" id="modCerrarX">&times;</button>
     <p class="adm-modal-title">¿Bajar esta publicación?</p>
     <p class="adm-modal-sub">"${esc(titulo)}" dejará de verse en el sitio, se rechazarán sus reservas pendientes y el propietario recibirá una notificación con el motivo. El registro no se borra: se puede restaurar desde el filtro "Bajadas".</p>
-    <textarea class="adm-modal-textarea" id="modMotivoBajar" maxlength="255" placeholder="Motivo (obligatorio, mínimo 5 caracteres). Lo verá el propietario."></textarea>
+    <textarea aria-label="Motivo (obligatorio, mínimo 5 caracteres). Lo verá el propietario." class="adm-modal-textarea" id="modMotivoBajar" maxlength="255" placeholder="Motivo (obligatorio, mínimo 5 caracteres). Lo verá el propietario."></textarea>
     <p class="adm-modal-sub" id="modBajarError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCancelarBajar">Cancelar</button>
@@ -560,7 +560,7 @@ async function abrirModalRoomie(id) {
       <dt>Fumador</dt><dd>${c.fumador ? "Sí" : "No"}</dd>
       <dt>Tiene mascota</dt><dd>${c.tiene_mascota ? "Sí" : "No"}</dd>
     </dl>
-    <p style="font-size:13.5px;color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
+    <p style="font-size:calc(13.5px * var(--escala-texto, 1));color:#555;line-height:1.5;margin:0 0 18px;">${esc(p.descripcion || "")}</p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCerrarDetalle">Cerrar</button>
       <button type="button" class="adm-row-btn is-danger" id="modBajarRoomieDesdeDetalle">Bajar perfil</button>
@@ -579,7 +579,7 @@ function abrirModalBajarRoomie(id, nombre) {
     <button class="adm-modal-close" type="button" id="modCerrarX">&times;</button>
     <p class="adm-modal-title">¿Bajar el perfil de ${esc(nombre)}?</p>
     <p class="adm-modal-sub">Dejará de verse en la búsqueda de roomies, se rechazarán sus citas pendientes y el dueño recibirá una notificación con el motivo. El registro no se borra: se puede restaurar desde el filtro "Bajados".</p>
-    <textarea class="adm-modal-textarea" id="modMotivoBajarRoomie" maxlength="255" placeholder="Motivo (obligatorio, mínimo 5 caracteres). Lo verá el dueño del perfil."></textarea>
+    <textarea aria-label="Motivo (obligatorio, mínimo 5 caracteres). Lo verá el dueño del perfil." class="adm-modal-textarea" id="modMotivoBajarRoomie" maxlength="255" placeholder="Motivo (obligatorio, mínimo 5 caracteres). Lo verá el dueño del perfil."></textarea>
     <p class="adm-modal-sub" id="modBajarRoomieError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCancelarBajarRoomie">Cancelar</button>
@@ -641,7 +641,7 @@ async function renderMensajes() {
   cont.innerHTML = mensajes.map((m) => `
     <div class="adm-reporte-card">
       <div class="adm-reporte-icon">
-        <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
       </div>
       <div class="adm-reporte-body">
         <div class="adm-reporte-top">
@@ -679,7 +679,7 @@ function abrirModalResponder(m) {
     <p class="adm-modal-title">Responder a ${esc(m.nombre)}</p>
     <p class="adm-modal-sub">${esc(m.asunto_label)} · ${esc(m.correo)}</p>
     <div class="adm-reporte-nota" style="margin:0 0 14px;"><strong>Su mensaje:</strong> ${esc(m.mensaje)}</div>
-    <textarea class="adm-modal-textarea" id="modTextoRespuesta" maxlength="5000" style="min-height:140px;" placeholder="Escribe la respuesta (mínimo 10 caracteres). Se enviará por correo a ${esc(m.correo)}."></textarea>
+    <textarea class="adm-modal-textarea" id="modTextoRespuesta" aria-label="Respuesta al mensaje" maxlength="5000" style="min-height:140px;" placeholder="Escribe la respuesta (mínimo 10 caracteres). Se enviará por correo a ${esc(m.correo)}."></textarea>
     <p class="adm-modal-sub" id="modResponderError" style="color:#c0261c;min-height:15px;margin-top:-6px;"></p>
     <div class="adm-modal-buttons">
       <button type="button" class="adm-row-btn" id="modCancelarResponder">Cancelar</button>

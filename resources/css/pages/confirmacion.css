@@ -64,7 +64,7 @@ footer {
 }
 
 .conf-card-title {
-  font-size: 15px;
+  font-size: calc(15px * var(--escala-texto, 1));
   font-weight: 800;
   color: #111;
   margin-bottom: 2px;
@@ -72,20 +72,20 @@ footer {
 
 .conf-card-rating {
   color: #f5a623;
-  font-size: 12px;
+  font-size: calc(12px * var(--escala-texto, 1));
   margin-bottom: 6px;
 }
 
 .conf-card-location {
-  font-size: 12.5px;
-  color: #888;
+  font-size: calc(12.5px * var(--escala-texto, 1));
+  color: #6b6b6b;
   margin-bottom: 16px;
 }
 
 .conf-card-row {
   display: flex;
   justify-content: space-between;
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--escala-texto, 1));
   color: #555;
   padding: 8px 0;
   border-bottom: 1px dashed #ececec;
@@ -96,7 +96,7 @@ footer {
 }
 
 .conf-card-row span:first-child {
-  color: #999;
+  color: #6b6b6b;
 }
 
 /* ── LADO DERECHO ── */
@@ -106,7 +106,7 @@ footer {
   border-radius: 50%;
   background: #eafaf0;
   color: #1fa855;
-  font-size: 24px;
+  font-size: calc(24px * var(--escala-texto, 1));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -116,26 +116,26 @@ footer {
 /* Solicitud rechazada: mismo círculo, en rojo suave (cita reutiliza este archivo con @import). */
 .conf-icon.is-rechazada {
   background: #fdeceb;
-  color: #e03;
+  color: #c0261c;
 }
 
 .conf-title {
-  font-size: 20px;
+  font-size: calc(20px * var(--escala-texto, 1));
   font-weight: 800;
   color: #111;
   margin-bottom: 8px;
 }
 
 .conf-lead {
-  font-size: 13.5px;
-  color: #777;
+  font-size: calc(13.5px * var(--escala-texto, 1));
+  color: #6b6b6b;
   max-width: 460px;
   margin-bottom: 24px;
   line-height: 1.6;
 }
 
 .conf-trip-heading {
-  font-size: 15px;
+  font-size: calc(15px * var(--escala-texto, 1));
   font-weight: 800;
   color: #111;
   margin-bottom: 16px;
@@ -145,7 +145,7 @@ footer {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   color: #444;
   margin-bottom: 16px;
 }
@@ -155,11 +155,11 @@ footer {
   height: 30px;
   border-radius: 50%;
   background: #f2f9fc;
-  color: #1a9ecf;
+  color: #14789d;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   flex-shrink: 0;
 }
 
@@ -167,21 +167,21 @@ footer {
   display: flex;
   justify-content: space-between;
   max-width: 460px;
-  font-size: 13px;
+  font-size: calc(13px * var(--escala-texto, 1));
   color: #444;
   padding: 9px 0;
   border-bottom: 1px dashed #ececec;
 }
 
 .conf-info-row span:first-child {
-  color: #999;
+  color: #6b6b6b;
 }
 
 .conf-price-row {
   display: flex;
   justify-content: space-between;
   max-width: 460px;
-  font-size: 15px;
+  font-size: calc(15px * var(--escala-texto, 1));
   font-weight: 800;
   color: #111;
   padding: 14px 0 0;
@@ -200,16 +200,16 @@ footer {
   padding: 13px;
   border-radius: 24px;
   border: none;
-  background: #1a9ecf;
+  background: #14789d;
   color: #fff;
-  font-size: 14px;
+  font-size: calc(14px * var(--escala-texto, 1));
   font-weight: 700;
   cursor: pointer;
   transition: background .2s;
 }
 
 .conf-btn-solid:hover {
-  background: #1585b0;
+  background: #0f6f96;
 }
 
 .conf-btn-outline {
@@ -219,7 +219,7 @@ footer {
   border: 1.5px solid #ececec;
   background: #fff;
   color: #555;
-  font-size: 14px;
+  font-size: calc(14px * var(--escala-texto, 1));
   font-weight: 700;
   cursor: pointer;
   transition: all .2s;
@@ -227,7 +227,7 @@ footer {
 
 .conf-btn-outline:hover {
   border-color: #e0554f;
-  color: #e0554f;
+  color: #c0261c;
 }
 
 /* ── ESTADO: SOLICITUD NO ENCONTRADA (id inválido, ya cancelada, etc.) ── */
@@ -238,7 +238,7 @@ footer {
 }
 
 .conf-not-found a {
-  color: #1a9ecf;
+  color: #14789d;
   font-weight: 600;
   text-decoration: none;
 }
@@ -278,15 +278,15 @@ footer {
     height: 160px;
   }
   .conf-title {
-    font-size: 18px;
+    font-size: calc(18px * var(--escala-texto, 1));
   }
   .conf-trip-heading {
-    font-size: 14px;
+    font-size: calc(14px * var(--escala-texto, 1));
   }
   .conf-icon {
     width: 46px;
     height: 46px;
-    font-size: 20px;
+    font-size: calc(20px * var(--escala-texto, 1));
   }
 }
 
@@ -297,11 +297,11 @@ footer {
     flex-direction: column;
   }
   .conf-detail {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--escala-texto, 1));
   }
   .conf-info-row,
   .conf-price-row {
-    font-size: 12.5px;
+    font-size: calc(12.5px * var(--escala-texto, 1));
   }
 }
 
@@ -312,10 +312,10 @@ footer {
     padding: 24px 20px 22px;
   }
   .cc-modal-title {
-    font-size: 16px;
+    font-size: calc(16px * var(--escala-texto, 1));
   }
   .cc-modal-text {
-    font-size: 13px;
+    font-size: calc(13px * var(--escala-texto, 1));
   }
 }
 
@@ -353,7 +353,7 @@ footer {
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  font-size: 22px;
+  font-size: calc(22px * var(--escala-texto, 1));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -371,15 +371,15 @@ footer {
 }
 
 .cc-modal-title {
-  font-size: 17px;
+  font-size: calc(17px * var(--escala-texto, 1));
   font-weight: 800;
   color: #111;
   margin-bottom: 8px;
 }
 
 .cc-modal-text {
-  font-size: 13.5px;
-  color: #777;
+  font-size: calc(13.5px * var(--escala-texto, 1));
+  color: #6b6b6b;
   line-height: 1.55;
   margin-bottom: 22px;
 }
@@ -394,7 +394,7 @@ footer {
   flex: 1;
   padding: 12px;
   border-radius: 24px;
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--escala-texto, 1));
   font-weight: 700;
   cursor: pointer;
   transition: all .2s;
@@ -408,8 +408,8 @@ footer {
 }
 
 .cc-modal-btn-outline:hover {
-  border-color: #1a9ecf;
-  color: #1a9ecf;
+  border-color: #14789d;
+  color: #14789d;
 }
 
 .cc-modal-btn-danger {
@@ -434,7 +434,7 @@ footer {
   display: block;
   height: 100%;
   width: 0%;
-  background: #1a9ecf;
+  background: #14789d;
   border-radius: 4px;
   animation: cc-progress 1.9s linear forwards;
 }

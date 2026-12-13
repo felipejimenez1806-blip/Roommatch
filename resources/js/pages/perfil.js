@@ -277,12 +277,12 @@ function activarEdicionCampo(row) {
 
   let inputHtml;
   if (campo.type === "select") {
-    inputHtml = `<select class="prf-field-select" data-input>
+    inputHtml = `<select class="prf-field-select" data-input aria-label="${esc(campo.label)}">
       <option value="">Selecciona una opción</option>
       ${campo.options.map((o) => `<option value="${esc(o.value)}"${esc(o.value === valorActual ? " selected" : "")}>${esc(o.label)}</option>`).join("")}
     </select>`;
   } else {
-    inputHtml = `<input class="prf-field-input" data-input type="${esc(campo.type)}" placeholder="${esc(campo.placeholder)}" value="${esc(valorActual.toString())}"/>`;
+    inputHtml = `<input class="prf-field-input" data-input aria-label="${esc(campo.label)}" type="${esc(campo.type)}" placeholder="${esc(campo.placeholder)}" value="${esc(valorActual.toString())}"/>`;
   }
 
   display.outerHTML = `${inputHtml}<div class="prf-field-error" data-error></div>`;
@@ -458,14 +458,14 @@ function numberField(campo, label, valorActual, placeholder) {
   return `
     <div class="prf-conv-field">
       <label>${esc(label)}</label>
-      <input type="number" min="0" data-conv-number="${esc(campo)}" value="${esc(valorActual ?? "")}" placeholder="${esc(placeholder)}"/>
+      <input type="number" aria-label="${esc(label)}" min="0" data-conv-number="${esc(campo)}" value="${esc(valorActual ?? "")}" placeholder="${esc(placeholder)}"/>
     </div>`;
 }
 function textField(campo, label, valorActual, placeholder) {
   return `
     <div class="prf-conv-field">
       <label>${esc(label)}</label>
-      <input type="text" data-conv-text="${esc(campo)}" value="${esc(valorActual ?? "")}" placeholder="${esc(placeholder)}"/>
+      <input type="text" aria-label="${esc(label)}" data-conv-text="${esc(campo)}" value="${esc(valorActual ?? "")}" placeholder="${esc(placeholder)}"/>
     </div>`;
 }
 
@@ -671,7 +671,7 @@ function abrirModalCalificacion({ titulo, sub, endpoint, onExito }) {
           </span>`).join("")}
       </div>
       <p class="rr-rating-value" id="rrRatingValue">Selecciona tu calificación (1 a 10)</p>
-      <textarea class="rr-textarea" id="rrComentario" placeholder="Cuéntale a otros usuarios cómo fue tu experiencia..."></textarea>
+      <textarea aria-label="Cuéntale a otros usuarios cómo fue tu experiencia" class="rr-textarea" id="rrComentario" placeholder="Cuéntale a otros usuarios cómo fue tu experiencia..."></textarea>
       <p class="rr-error" id="rrError">Selecciona una calificación y escribe un comentario (mínimo 10 caracteres).</p>
       <div class="rr-buttons">
         <button type="button" class="rr-btn rr-btn-ghost" id="rrCancelar">Cancelar</button>

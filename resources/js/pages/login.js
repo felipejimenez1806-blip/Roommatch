@@ -88,12 +88,12 @@ function inyectarEstilosSelectorRol() {
   style.textContent = `
     .rm-overlay { position: fixed; inset: 0; background: rgba(20,20,20,.5); display:flex; align-items:center; justify-content:center; z-index:1000; padding:20px; font-family: 'Inter', sans-serif; }
     .rm-rol-modal { background:#fff; border-radius:16px; padding:28px; max-width:360px; width:100%; }
-    .rm-rol-title { font-size:17px; font-weight:800; color:#1c1c1c; margin:0 0 6px; }
-    .rm-rol-text { font-size:13.5px; color:#666; margin:0 0 18px; line-height:1.5; }
+    .rm-rol-title { font-size:calc(17px * var(--escala-texto, 1)); font-weight:800; color:#1c1c1c; margin:0 0 6px; }
+    .rm-rol-text { font-size:calc(13.5px * var(--escala-texto, 1)); color:#666; margin:0 0 18px; line-height:1.5; }
     .rm-rol-opciones { display:flex; flex-direction:column; gap:8px; }
-    .rm-rol-btn { font-family:inherit; font-size:14px; font-weight:700; padding:13px 16px; border-radius:12px; border:1.5px solid #ececec; background:#fff; color:#333; cursor:pointer; text-align:left; }
-    .rm-rol-btn:hover { border-color:#1a9ecf; color:#1a9ecf; }
-    .rm-rol-error { font-size:12.5px; color:#c0261c; margin:12px 0 0; min-height:15px; }
+    .rm-rol-btn { font-family:inherit; font-size:calc(14px * var(--escala-texto, 1)); font-weight:700; padding:13px 16px; border-radius:12px; border:1.5px solid #ececec; background:#fff; color:#333; cursor:pointer; text-align:left; }
+    .rm-rol-btn:hover { border-color:#14789d; color:#14789d; }
+    .rm-rol-error { font-size:calc(12.5px * var(--escala-texto, 1)); color:#c0261c; margin:12px 0 0; min-height:15px; }
   `;
   document.head.appendChild(style);
 }
