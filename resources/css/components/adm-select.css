@@ -14,7 +14,7 @@
   justify-content: space-between;
   gap: 10px;
   font-family: inherit;
-  font-size: 14px;
+  font-size: calc(14px * var(--escala-texto, 1));
   padding: 11px 14px;
   border: 1.5px solid #e3e7ec;
   border-radius: 12px;
@@ -29,7 +29,7 @@
 .adm-select-trigger:focus-visible,
 .adm-select.is-open .adm-select-trigger {
   outline: none;
-  border-color: #1a9ecf;
+  border-color: #14789d;
   box-shadow: 0 0 0 3px rgba(26, 158, 207, .14);
 }
 
@@ -47,7 +47,7 @@
   stroke-linejoin: round;
   transition: transform .18s ease, stroke .15s;
 }
-.adm-select.is-open .adm-select-chevron { transform: rotate(180deg); stroke: #1a9ecf; }
+.adm-select.is-open .adm-select-chevron { transform: rotate(180deg); stroke: #14789d; }
 
 .adm-select-menu {
   position: absolute;
@@ -79,21 +79,21 @@
   gap: 10px;
   padding: 10px 12px;
   border-radius: 8px;
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--escala-texto, 1));
   font-weight: 600;
   color: #333;
   cursor: pointer;
   transition: background .12s, color .12s;
 }
 .adm-select-option:hover,
-.adm-select-option:focus-visible { background: #eaf6fc; color: #1a9ecf; outline: none; }
-.adm-select-option.is-selected { background: #eaf6fc; color: #1a9ecf; }
+.adm-select-option:focus-visible { background: #eaf6fc; color: #14789d; outline: none; }
+.adm-select-option.is-selected { background: #eaf6fc; color: #14789d; }
 
 .adm-select-check {
   flex-shrink: 0;
   width: 15px;
   height: 15px;
-  stroke: #1a9ecf;
+  stroke: #14789d;
   fill: none;
   stroke-width: 2.6;
   stroke-linecap: round;

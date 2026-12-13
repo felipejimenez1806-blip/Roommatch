@@ -31,7 +31,7 @@
   <p class="prf-subtitle">Revisa el contenido publicado y baja lo que incumpla las normas. Una publicación bajada se puede restaurar.</p>
 
   <div class="adm-toolbar">
-    <input class="adm-search" id="modPubsSearch" type="text" placeholder="Buscar por título, zona o propietario..." autocomplete="off"/>
+    <input aria-label="Buscar por título, zona o propietario" class="adm-search" id="modPubsSearch" type="text" placeholder="Buscar por título, zona o propietario..." autocomplete="off"/>
     <div class="prf-subtabs" id="modPubsFiltros">
       <button class="prf-subtab active" data-filtro="activas" type="button">Activas</button>
       <button class="prf-subtab" data-filtro="eliminadas" type="button">Bajadas</button>
@@ -49,7 +49,7 @@
   <p class="prf-subtitle">Revisa los perfiles de roomie publicados y baja los que incumplan las normas. Un perfil bajado se puede restaurar.</p>
 
   <div class="adm-toolbar">
-    <input class="adm-search" id="modRoomiesSearch" type="text" placeholder="Buscar por nombre o zona..." autocomplete="off"/>
+    <input aria-label="Buscar por nombre o zona" class="adm-search" id="modRoomiesSearch" type="text" placeholder="Buscar por nombre o zona..." autocomplete="off"/>
     <div class="prf-subtabs" id="modRoomiesFiltros">
       <button class="prf-subtab active" data-filtro="activos" type="button">Activos</button>
       <button class="prf-subtab" data-filtro="eliminados" type="button">Bajados</button>

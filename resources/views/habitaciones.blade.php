@@ -35,9 +35,9 @@
     <div class="filter-block">
       <p class="filter-title">Precio mensual (COP)</p>
       <div class="price-range-row">
-        <input type="number" id="precioMin" placeholder="Mínimo" min="0" step="50000"/>
+        <input aria-label="Precio mínimo" type="number" id="precioMin" placeholder="Mínimo" min="0" step="50000"/>
         <span>—</span>
-        <input type="number" id="precioMax" placeholder="Máximo" min="0" step="50000"/>
+        <input aria-label="Precio máximo" type="number" id="precioMax" placeholder="Máximo" min="0" step="50000"/>
       </div>
     </div>
 
@@ -148,7 +148,7 @@
   </aside>
 
   <!-- RESULTADOS -->
-  <main class="rooms-results">
+  <div class="rooms-results">
     <div class="rooms-results-header">
       <p class="rooms-results-count" id="roomsResultsCount"></p>
       <div class="rooms-sort">
@@ -165,7 +165,7 @@
     <div class="rooms-list" id="roomsList"></div>
 
     <div class="rooms-pagination" id="roomsPagination"></div>
-  </main>
+  </div>
 </div>
 
 @endsection

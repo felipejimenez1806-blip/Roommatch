@@ -41,24 +41,24 @@ import { esc } from "./core/html.js";
     style.textContent = `
       .rm-overlay { position: fixed; inset: 0; background: rgba(20,20,20,.5); display:flex; align-items:center; justify-content:center; z-index:1000; padding:20px; font-family: 'Inter', sans-serif; }
       .rm-logout-box { background:#fff; border-radius:16px; padding:32px 40px; display:flex; flex-direction:column; align-items:center; gap:14px; }
-      .rm-logout-spinner { width:30px; height:30px; border:3px solid #ececec; border-top-color:#1a9ecf; border-radius:50%; animation: rm-spin .7s linear infinite; }
+      .rm-logout-spinner { width:30px; height:30px; border:3px solid #ececec; border-top-color:#14789d; border-radius:50%; animation: rm-spin .7s linear infinite; }
       @keyframes rm-spin { to { transform: rotate(360deg); } }
-      .rm-logout-text { font-size:14px; color:#555; font-weight:600; }
+      .rm-logout-text { font-size:calc(14px * var(--escala-texto, 1)); color:#555; font-weight:600; }
       .rm-inactividad-modal { background:#fff; border-radius:16px; padding:28px; max-width:360px; width:100%; text-align:center; }
-      .rm-inactividad-title { font-size:17px; font-weight:800; color:#1c1c1c; margin:0 0 6px; }
-      .rm-inactividad-text { font-size:13.5px; color:#666; margin:0 0 20px; line-height:1.5; }
-      .rm-inactividad-btn { font-family:inherit; font-size:13.5px; font-weight:700; padding:10px 24px; border-radius:24px; border:none; background:#1a9ecf; color:#fff; cursor:pointer; }
-      .rm-inactividad-btn:hover { background:#1585b0; }
+      .rm-inactividad-title { font-size:calc(17px * var(--escala-texto, 1)); font-weight:800; color:#1c1c1c; margin:0 0 6px; }
+      .rm-inactividad-text { font-size:calc(13.5px * var(--escala-texto, 1)); color:#666; margin:0 0 20px; line-height:1.5; }
+      .rm-inactividad-btn { font-family:inherit; font-size:calc(13.5px * var(--escala-texto, 1)); font-weight:700; padding:10px 24px; border-radius:24px; border:none; background:#14789d; color:#fff; cursor:pointer; }
+      .rm-inactividad-btn:hover { background:#0f6f96; }
       .rm-rol-modal { background:#fff; border-radius:16px; padding:28px; max-width:360px; width:100%; }
-      .rm-rol-title { font-size:17px; font-weight:800; color:#1c1c1c; margin:0 0 6px; }
-      .rm-rol-text { font-size:13.5px; color:#666; margin:0 0 18px; line-height:1.5; }
+      .rm-rol-title { font-size:calc(17px * var(--escala-texto, 1)); font-weight:800; color:#1c1c1c; margin:0 0 6px; }
+      .rm-rol-text { font-size:calc(13.5px * var(--escala-texto, 1)); color:#666; margin:0 0 18px; line-height:1.5; }
       .rm-rol-opciones { display:flex; flex-direction:column; gap:8px; margin-bottom:14px; }
-      .rm-rol-btn { font-family:inherit; font-size:13.5px; font-weight:700; padding:11px 16px; border-radius:12px; border:1.5px solid #ececec; background:#fff; color:#333; cursor:pointer; text-align:left; }
-      .rm-rol-btn:hover { border-color:#1a9ecf; color:#1a9ecf; }
-      .rm-rol-btn.is-active { border-color:#1a9ecf; background:#eaf6fc; color:#1a9ecf; cursor:default; }
-      .rm-rol-password { width:100%; box-sizing:border-box; font-family:inherit; font-size:13.5px; padding:10px 12px; border:1.5px solid #ececec; border-radius:10px; margin-bottom:8px; }
-      .rm-rol-error { font-size:12.5px; color:#c0261c; margin:0 0 10px; min-height:15px; }
-      .rm-rol-cerrar { font-family:inherit; font-size:13px; font-weight:700; padding:9px 16px; border-radius:20px; border:1.5px solid #ececec; background:#fff; color:#555; cursor:pointer; width:100%; }
+      .rm-rol-btn { font-family:inherit; font-size:calc(13.5px * var(--escala-texto, 1)); font-weight:700; padding:11px 16px; border-radius:12px; border:1.5px solid #ececec; background:#fff; color:#333; cursor:pointer; text-align:left; }
+      .rm-rol-btn:hover { border-color:#14789d; color:#14789d; }
+      .rm-rol-btn.is-active { border-color:#14789d; background:#eaf6fc; color:#14789d; cursor:default; }
+      .rm-rol-password { width:100%; box-sizing:border-box; font-family:inherit; font-size:calc(13.5px * var(--escala-texto, 1)); padding:10px 12px; border:1.5px solid #ececec; border-radius:10px; margin-bottom:8px; }
+      .rm-rol-error { font-size:calc(12.5px * var(--escala-texto, 1)); color:#c0261c; margin:0 0 10px; min-height:15px; }
+      .rm-rol-cerrar { font-family:inherit; font-size:calc(13px * var(--escala-texto, 1)); font-weight:700; padding:9px 16px; border-radius:20px; border:1.5px solid #ececec; background:#fff; color:#555; cursor:pointer; width:100%; }
       .rm-rol-cerrar:hover { background:#f2f2f2; }
       .rm-rol-buttons { display:flex; gap:8px; }
       .rm-rol-buttons .rm-rol-cerrar { width:auto; flex:1; }
@@ -125,7 +125,7 @@ import { esc } from "./core/html.js";
             </button>`).join("")}
         </div>
         <div id="rmRolPasswordWrap" hidden>
-          <input type="password" class="rm-rol-password" id="rmRolPassword" placeholder="Tu contraseña actual" autocomplete="off"/>
+          <input aria-label="Tu contraseña actual" type="password" class="rm-rol-password" id="rmRolPassword" placeholder="Tu contraseña actual" autocomplete="off"/>
         </div>
         <p class="rm-rol-error" id="rmRolError"></p>
         <button type="button" class="rm-rol-cerrar" id="rmRolCerrar">Cancelar</button>

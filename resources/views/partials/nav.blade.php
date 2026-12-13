@@ -1,6 +1,6 @@
-<nav>
+<nav aria-label="Principal">
   <a class="logo" href="{{ route('index') }}">
-    <img src="{{ asset('Img/logo_roommatch.png') }}" alt="Roommatch" class="logo-img"/>
+    <img src="{{ asset('Img/logo_roommatch.png') }}" alt="Roommatch, ir al inicio" class="logo-img"/>
   </a>
   <ul class="nav-links">
     <li><a href="{{ url('/habitaciones') }}">Habitaciones</a></li>
@@ -33,7 +33,8 @@
       @endif
 
       <a class="nav-bell" id="navBell" href="{{ url('/perfil#panelNotificaciones') }}" title="Notificaciones">
-        <svg class="nav-bell-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <span class="a11y-solo-lector">Notificaciones</span>
+        <svg aria-hidden="true" focusable="false" class="nav-bell-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
           <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
         </svg>
@@ -42,7 +43,7 @@
       <a class="user-menu-trigger" id="userMenuTrigger" href="{{ route('perfil') }}" title="Mi perfil">
         <span class="user-avatar" id="userAvatar">
           @if ($usuarioNav->foto_perfil)
-            <img src="{{ $usuarioNav->foto_perfil }}" alt="{{ $primerNombreNav }}"/>
+            <img src="{{ $usuarioNav->foto_perfil }}" alt=""/>
           @else
             {{ $inicialNav }}
           @endif

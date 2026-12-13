@@ -37,9 +37,9 @@
     <div class="filter-block">
       <p class="filter-title">Presupuesto mensual (COP)</p>
       <div class="price-range-row">
-        <input type="number" id="presupuestoMin" placeholder="Mínimo" min="0" step="50000"/>
+        <input aria-label="Presupuesto mínimo" type="number" id="presupuestoMin" placeholder="Mínimo" min="0" step="50000"/>
         <span>—</span>
-        <input type="number" id="presupuestoMax" placeholder="Máximo" min="0" step="50000"/>
+        <input aria-label="Presupuesto máximo" type="number" id="presupuestoMax" placeholder="Máximo" min="0" step="50000"/>
       </div>
     </div>
 
@@ -130,7 +130,7 @@
   </aside>
 
   <!-- RESULTADOS -->
-  <main class="roomies-results">
+  <div class="roomies-results">
     <div class="roomies-results-header">
       <p class="roomies-results-count" id="roomiesResultsCount"></p>
       <div class="roomies-sort">
@@ -147,7 +147,7 @@
     <div class="roomies-list" id="roomiesList"></div>
 
     <div class="roomies-pagination" id="roomiesPagination"></div>
-  </main>
+  </div>
 </div>
 
 @endsection

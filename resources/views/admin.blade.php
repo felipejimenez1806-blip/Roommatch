@@ -35,7 +35,7 @@
   </div>
 
   <div class="adm-toolbar">
-    <input class="adm-search" id="admUsuariosSearch" type="text" placeholder="Buscar por nombre o correo..." autocomplete="off" name="adm_buscar_usuario_no_autofill"/>
+    <input aria-label="Buscar por nombre o correo" class="adm-search" id="admUsuariosSearch" type="text" placeholder="Buscar por nombre o correo..." autocomplete="off" name="adm_buscar_usuario_no_autofill"/>
     <div class="prf-subtabs" id="admUsuariosFiltros">
       <button class="prf-subtab active" data-filtro="todos" type="button">Todos</button>
       <button class="prf-subtab" data-filtro="cliente" type="button">Clientes</button>
@@ -62,7 +62,7 @@
   <p class="prf-subtitle">Supervisa el contenido publicado por los usuarios</p>
 
   <div class="adm-toolbar">
-    <input class="adm-search" id="admPubsSearch" type="text" placeholder="Buscar por título, zona o propietario..."/>
+    <input aria-label="Buscar por título, zona o propietario" class="adm-search" id="admPubsSearch" type="text" placeholder="Buscar por título, zona o propietario..."/>
     <!-- Con soft delete, "Eliminada" ya no significa "borrada de la BD":
          el registro sigue ahí y se puede restaurar. Estos subtabs dejan
          auditar lo eliminado sin mezclarlo con el catálogo activo. -->
@@ -83,7 +83,7 @@
   <p class="prf-subtitle">Supervisa los perfiles de roomie publicados por los usuarios</p>
 
   <div class="adm-toolbar">
-    <input class="adm-search" id="admRoomiesSearch" type="text" placeholder="Buscar por nombre o zona..."/>
+    <input aria-label="Buscar por nombre o zona" class="adm-search" id="admRoomiesSearch" type="text" placeholder="Buscar por nombre o zona..."/>
     <div class="prf-subtabs" id="admRoomiesFiltros">
       <button class="prf-subtab active" data-filtro="activos" type="button">Activos</button>
       <button class="prf-subtab" data-filtro="eliminados" type="button">Eliminados</button>
@@ -167,11 +167,11 @@
   <p class="prf-subtitle">Registro de lo que hacen moderadores y administradores: reportes, publicaciones, mensajes, bloqueos y roles</p>
 
   <div class="adm-toolbar" style="flex-wrap:wrap;gap:10px;">
-    <input class="adm-search" id="admAuditoriaSearch" type="text" placeholder="Buscar por persona o por elemento..." autocomplete="off" name="adm_buscar_auditoria_no_autofill"/>
+    <input aria-label="Buscar por persona o por elemento" class="adm-search" id="admAuditoriaSearch" type="text" placeholder="Buscar por persona o por elemento..." autocomplete="off" name="adm_buscar_auditoria_no_autofill"/>
     <div class="adm-audit-select" id="admAuditoriaAccionHost"></div>
     <div class="adm-audit-select is-rol" id="admAuditoriaRolHost"></div>
-    <input class="adm-search" id="admAuditoriaDesde" type="date" style="max-width:170px;" title="Desde"/>
-    <input class="adm-search" id="admAuditoriaHasta" type="date" style="max-width:170px;" title="Hasta"/>
+    <input aria-label="Fecha desde" class="adm-search" id="admAuditoriaDesde" type="date" style="max-width:170px;" title="Desde"/>
+    <input aria-label="Fecha hasta" class="adm-search" id="admAuditoriaHasta" type="date" style="max-width:170px;" title="Hasta"/>
   </div>
 
   <div class="adm-table-wrap">
@@ -185,7 +185,7 @@
   <div class="prf-empty" id="admAuditoriaEmpty" hidden>No hay acciones registradas con esos filtros.</div>
 
   <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap;">
-    <span id="admAuditoriaPagina" style="font-size:13px;color:#666;"></span>
+    <span id="admAuditoriaPagina" style="font-size:calc(13px * var(--escala-texto, 1));color:#666;"></span>
     <div style="display:flex;gap:8px;">
       <button type="button" class="adm-row-btn" id="admAuditoriaPrev">Anterior</button>
       <button type="button" class="adm-row-btn" id="admAuditoriaNext">Siguiente</button>
