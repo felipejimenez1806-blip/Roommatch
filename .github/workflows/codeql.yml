@@ -1,0 +1,27 @@
+name: "CodeQL"
+on:
+  push:
+    branches: [ "main", "analisis" ]
+  pull_request:
+    branches: [ "main" ]
+  schedule:
+    - cron: "0 6 * * 1"
+jobs:
+  analyze:
+    name: Analizar
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+      contents: read
+    strategy:
+      matrix:
+        language: [ "javascript-typescript" ]
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+      - name: Iniciar CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: ${{ matrix.language }}
+      - name: Ejecutar analisis
+        uses: github/codeql-action/analyze@v3

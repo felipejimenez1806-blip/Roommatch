@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Roommatch – Encuentra tu espacio')
+@section('description', 'Encuentra habitaciones y roomies en las 20 localidades de Bogotá. Busca por zona, compara opciones y reserva en RoomMatch.')
 
 @section('content')
 

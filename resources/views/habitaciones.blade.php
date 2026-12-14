@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Roommatch – Habitaciones')
+@section('description', 'Explora habitaciones, casas y apartamentos en arriendo en Bogotá. Filtra por zona, precio y servicios con RoomMatch.')
 
 @push('css')
 @vite('resources/css/pages/habitaciones.css')
