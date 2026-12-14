@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Roommatch – Roomies')
+@section('description', 'Conoce a personas que buscan compartir vivienda en Bogotá. Revisa perfiles de roomies, su presupuesto y su zona preferida.')
 
 @push('css')
 @vite('resources/css/pages/roomies.css')
