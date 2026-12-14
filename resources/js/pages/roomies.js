@@ -10,8 +10,6 @@
 import { API_BASE, appUrl } from "../core/config.js";
 import { esc } from "../core/html.js";
 
-const RESULTADOS_POR_PAGINA = 6;
-
 let ordenActual = "recientes";
 let paginaActual = 1;
 let debounceTimer = null;

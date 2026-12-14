@@ -11,8 +11,7 @@
 
 import { API_BASE, appUrl } from "../core/config.js";
 import { cabecerasAutenticadas } from "../core/auth.js";
-import { normalizarTelefono, formatearTelefono, MENSAJE_TELEFONO } from "../core/validacion.js";
-
+import { normalizarTelefono, MENSAJE_TELEFONO } from "../core/validacion.js";
 // --- Referencias DOM ---
 const form = document.getElementById("signupForm");
 
