@@ -16,7 +16,6 @@ import { normalizarTelefono, formatearTelefono, MENSAJE_TELEFONO } from "../core
 
 const TOTAL_PASOS = 2;
 
-let pasoActual = 1;
 const datos = { telefono: "", genero: "" };
 
 // --- Referencias DOM ---
@@ -69,8 +68,6 @@ requerirSesion();
 
 // --- Navegación entre pasos ---
 function irAPaso(nuevoPaso) {
-  pasoActual = nuevoPaso;
-
   paneles.forEach((panel) => {
     panel.classList.toggle("is-active", Number(panel.dataset.panel) === nuevoPaso);
   });

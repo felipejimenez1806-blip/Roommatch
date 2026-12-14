@@ -13,8 +13,7 @@
 import { API_BASE, appUrl } from "../core/config.js";
 import { requerirSesion, obtenerUsuario, cabecerasAutenticadas, manejarNoAutorizado } from "../core/auth.js";
 import { esc } from "../core/html.js";
-import { normalizarTelefono, formatearTelefono, MENSAJE_TELEFONO } from "../core/validacion.js";
-
+import { normalizarTelefono } from "../core/validacion.js";
 // Página privada: sin sesión no hay nada que hacer aquí.
 requerirSesion();
 
